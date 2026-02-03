@@ -1,0 +1,107 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=DM+Serif+Display:ital@0;1&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Karla:ital,wght@0,200..800;1,200..800&family=Noto+Sans+Caucasian+Albanian&family=Outfit:wght@100..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Public+Sans:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+body {
+	font-family: "DM Sans";
+	background: #0f1117;
+	color: white;
+	min-height: 100vh;
+}
+
+header {
+	display: flex;
+	justify-content: space-between;
+	padding: 24px 40px;
+}
+
+header img {
+	height: 28px;
+}
+
+main {
+	max-width: 1100px;
+	margin: auto;
+	padding: 40px;
+	text-align: center;
+}
+
+h1 {
+	font-size: 2.4rem;
+	margin-bottom: 10px;
+}
+
+.extra {
+	color: #9aa0b4;
+	margin-bottom: 24px;
+}
+
+textarea {
+	width: 100%;
+	max-width: 900px;
+	min-height: 140px;
+	padding: 20px;
+	background: #181b23;
+	color: white;
+	border: 1px solid #262a36;
+	border-radius: 12px;
+        resize: none;
+}
+
+textarea:focus {
+	outline: none;
+	border-color: #b78cff;
+}
+
+.options {
+	display: flex;
+	justify-content: center;
+	gap: 20px;
+	color: #9aa0b4;
+	font-size: 0.9rem;
+	margin: 16px 0;
+}
+
+.cards {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+	gap: 20px;
+	margin-top: 32px;
+}
+
+.card {
+	padding: 24px;
+	border-radius: 16px;
+	color: #111;
+}
+
+.card.purple {
+	background: #b78cff no-repeat url(./assets/purp.svg) right;
+        height: 155px;
+}
+
+.card.orange {
+	background: #ffb020 no-repeat url(./assets/yel.svg) right;
+        height: 155px;
+}
+
+.card.coral {
+	background: #ff7a5c no-repeat url(./assets/saum.svg) right;
+        height: 155px;
+}
+
+.stats-more {
+	margin-top: 48px;
+	background: #181b23;
+	padding: 28px;
+	border-radius: 16px;
+}
+
+details {
+	margin-top: 12px;
+	color: #9aa0b4;
+}

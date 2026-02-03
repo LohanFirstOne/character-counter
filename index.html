@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<link rel="stylesheet" href="styles.css" />
+		<title>Character Counter</title>
+	</head>
+
+	<body>
+		<header>
+			<img src="assets/Logo.svg" alt="logo" />
+			<p>Character Counter</p>
+			<img src="assets/Settings.svg" alt="settings" />
+		</header>
+
+		<main>
+			<h1>Analyze your text in real-time.</h1>
+
+			<textarea id="TxT" placeholder="Start typing here..."></textarea>
+
+			<div class="options">
+				<label>
+					<input id="exclude-spaces" type="checkbox" />
+					Exclude Spaces
+				</label>
+
+				<label>
+					<input type="checkbox" />
+					Set Character Limit
+				</label>
+
+				<span>Approx. reading time &lt; 1 min</span>
+			</div>
+
+			<section class="cards">
+				<div class="card purple">
+					<p id="countCharact" class="count">...</p>
+					<p>Total Characters</p>
+				</div>
+
+				<div class="card orange">
+					<p id="countWord" class="count">...</p>
+					<p>Word Count</p>
+				</div>
+
+				<div class="card coral">
+					<p id="countSent" class="count">...</p>
+					<p>Sentence Count</p>
+				</div>
+			</section>
+
+			<section class="stats-more">
+				<p>Letter Density</p>
+				<details>
+					<summary>Show more details</summary>
+					<p>Letter statistics will appear here.</p>
+				</details>
+			</section>
+		</main>
+
+		<script src="app.js"></script>
+	</body>
+</html>
